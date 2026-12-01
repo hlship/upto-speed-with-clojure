@@ -27,9 +27,3 @@
 (defmacro input
   []
   `(source-lines ~(-> *ns* ns-name str) "input"))
-
-(comment
-  (sample)
-  
-  ;
-  )
